@@ -4,16 +4,13 @@ const enqueryModle = require("../Modle/Estate-Modle");
 
 let enqueryInsert = async (req, res) => {
     try {
-        let { name, email, phone, subject ,country , services ,message } = req.body;
+        let { name, email, phone, message } = req.body;
 
 
         let enquiry = new enqueryModle({
             name,
             email,
             phone,
-            subject,
-            country,
-            services,
             message
         });
 
